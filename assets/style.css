@@ -260,3 +260,41 @@ p.note { margin-top: 1.4rem; font-size: .9rem; color: var(--muted); }
 .history li { display: grid; grid-template-columns: 11rem 1fr; gap: 1rem; padding: .5rem 0; border-bottom: 1px solid var(--line); margin: 0; }
 .history .date { font-weight: 700; color: var(--navy); font-family: "Roboto", "Noto Sans KR", sans-serif; }
 @media (max-width: 760px) { .history li { grid-template-columns: 1fr; gap: .1rem; } }
+
+/* collaboration page */
+.chips { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1.2rem 0 .5rem; }
+.chips a {
+  border: 1px solid var(--navy); border-radius: 999px; padding: .2rem .8rem;
+  font-size: .9rem; text-decoration: none; color: var(--navy); background: #fff;
+}
+.chips a:hover { background: var(--navy); color: #fff; }
+.cap {
+  border: 1px solid var(--line); border-top: 4px solid var(--navy);
+  border-radius: 4px; padding: 1.2rem 1.4rem .9rem; margin: 0 0 1.2rem;
+  scroll-margin-top: 80px;
+}
+.cap h3 { margin: 0 0 .7rem; font-size: 1.25rem; }
+.cap .num { color: var(--navy); margin-right: .2rem; }
+.cap p { margin: 0 0 .6rem; font-size: .97rem; }
+.cap p > b { color: var(--navy); margin-right: .4rem; }
+.cap .lbl { font-weight: 700; color: var(--navy); margin-bottom: .2rem; }
+.cap ul.qs { margin: 0 0 .8rem; padding-left: 1.3rem; }
+.cap ul.qs li { margin: .15rem 0; }
+.cap .refs { font-size: .88rem; color: var(--muted); }
+.cap .refs b { color: var(--muted); }
+.cap details.rel { margin-top: .2rem; }
+.aud { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; }
+.aud-item { background: var(--bg-soft); border-radius: 4px; padding: 1rem 1.2rem; }
+.aud-item h3 { margin: 0 0 .2rem; font-size: 1.08rem; }
+.aud-item .aud-caps { color: var(--navy); font-weight: 700; letter-spacing: .08em; margin: 0 0 .3rem; }
+.aud-item p { margin: 0; font-size: .95rem; }
+.forms { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+.forms div { border: 1px solid var(--line); border-radius: 4px; padding: .9rem 1rem; }
+.forms b { display: block; color: var(--navy); margin-bottom: .2rem; font-family: "Roboto", "Noto Sans KR", sans-serif; }
+.forms span { font-size: .92rem; color: var(--ink); }
+ul.exp > li { margin: .5rem 0; }
+ul.exp ul { margin-top: .2rem; }
+@media (max-width: 760px) {
+  .aud { grid-template-columns: 1fr; }
+  .forms { grid-template-columns: 1fr 1fr; }
+}

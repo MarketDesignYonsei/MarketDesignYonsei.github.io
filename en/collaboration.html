@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Collaboration & Advisory | Market Design Lab, Yonsei University</title>
+<meta name="description" content="Commissioned research and advisory services on bid data analysis, auction and procurement design, negotiation strategy, bid-rigging detection, and assignment systems.">
+<link rel="alternate" hreflang="ko" href="https://marketdesignyonsei.github.io/collaboration.html">
+<link rel="alternate" hreflang="en" href="https://marketdesignyonsei.github.io/en/collaboration.html">
+<link rel="icon" type="image/png" href="../assets/img/yonsei-emblem-sm.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Roboto:wght@400;500;700&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="topbar">
+  <div class="inner">
+    <a class="brand" href="index.html"><img src="../assets/img/yonsei-emblem-sm.png" alt="">MDL</a>
+    <button class="menu-toggle" aria-label="Menu" aria-expanded="false" onclick="var n=document.getElementById('nav');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">&#9776;</button>
+    <nav class="nav" id="nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="research.html">Research</a>
+      <a href="collaboration.html" aria-current="page">Collaboration</a>
+      <a href="people.html">People</a>
+      <a class="lang" href="../collaboration.html" lang="ko">한국어</a>
+    </nav>
+  </div>
+</header>
+<section class="hero small">
+  <img class="net" src="../assets/img/network.svg" alt="">
+  <img class="net left" src="../assets/img/network.svg" alt="">
+  <h1>Collaboration &amp; Advisory</h1>
+</section>
+<main id="main">
+<h2>Overview</h2>
+<p>The Market Design Lab supports decision-making by firms and public institutions on auctions and procurement, negotiation, competition policy, and assignment systems. Combining economic theory, empirical analysis, and experiments, we answer three questions. How do participants behave under the current rules? How would outcomes change under different rules? Which rules best serve the given objectives?</p>
+<nav class="chips" aria-label="Capabilities">
+  <a href="#cost">① Recovering Costs and Willingness to Pay from Bid Data</a>
+  <a href="#counterfactual">② Comparing Institutions through Counterfactual Analysis</a>
+  <a href="#experiment">③ Testing Institutions in Experiments</a>
+  <a href="#design">④ Designing Auction and Procurement Rules</a>
+  <a href="#bargaining">⑤ Bargaining and Negotiation Strategy</a>
+  <a href="#antitrust">⑥ Detecting Bid Rigging and Competition Policy Analysis</a>
+  <a href="#matching">⑦ Designing Assignment and Matching Rules</a>
+</nav>
+
+<h2>Capabilities</h2>
+  <article class="cap" id="cost">
+    <h3><span class="num">①</span> Recovering Costs and Willingness to Pay from Bid Data</h3>
+    <div class="cap-body">
+      <p class="lbl">Questions we answer</p>
+      <ul class="qs">
+        <li>What are suppliers' true costs, and how large is the margin included in their bids?</li>
+        <li>How much do auction participants value the object (willingness to pay)?</li>
+        <li>Are bidders risk averse?</li>
+      </ul>
+      <p><b>Approach</b> An observed bid combines the bidder's cost (in a reverse auction) or willingness to pay (in an auction) with the bidder's expectation about competition. We use the equilibrium conditions of auction theory to recover the distribution of costs or willingness to pay from bid data (structural estimation).</p>
+      <p><b>Deliverables</b> Estimated distributions of costs or willingness to pay by product group, estimated margins, the degree of bidder risk aversion, and an evidence base for choosing product groups for sealed-bid auctions</p>
+      <p class="refs"><b>Key references</b> Guerre, Perrigne &amp; Vuong (2000, <i>Econometrica</i>); Campo, Guerre, Perrigne &amp; Vuong (2011, <i>Review of Economic Studies</i>)</p>
+      <details class="rel">
+        <summary>Related research by our members (6)</summary>
+        <ul class="publist">
+<li>Paul Sungwook Koh (2023), <a href="https://www.sciencedirect.com/science/article/pii/S0304407623002154">Stable Outcomes and Information in Games: An Empirical Framework</a></li>
+<li>Jaeok Park (2016), <a href="http://link.springer.com/article/10.1007/s00199-015-0915-6">Second-Price Auctions with Sequential and Costly Participation</a></li>
+<li>Paul Sungwook Koh (Working Paper), <a href="https://arxiv.org/abs/2205.05002">Estimating Discrete Games of Complete Information: Bringing Logit Back in the Game</a></li>
+<li>Paul Sungwook Koh (Working Paper), <a href="https://arxiv.org/abs/2205.03706">Identification and Estimation of Dynamic Games with Unknown Information Structure</a></li>
+<li>Paul Sungwook Koh (Working Paper), <a href="https://deveshraval.github.io/scopeEconomies.pdf">Economies of Scope from Shared Inputs</a></li>
+<li>Paul Sungwook Koh (Working Paper), <a href="https://arxiv.org/abs/2604.21423">Demand Curvature and Pass-Through in Multiproduct Oligopoly</a></li>
+        </ul>
+      </details>
+    </div>
+  </article>
+  <article class="cap" id="counterfactual">
+    <h3><span class="num">②</span> Comparing Institutions through Counterfactual Analysis</h3>
+    <div class="cap-body">
+      <p class="lbl">Questions we answer</p>
+      <ul class="qs">
+        <li>How would winning prices have changed under a different auction format (ascending or descending)?</li>
+        <li>Which starting (reserve) price balances expected procurement cost against the risk of a failed auction?</li>
+        <li>How much information about bidding outcomes, such as winning prices and rankings, should be disclosed?</li>
+      </ul>
+      <p><b>Approach</b> We combine the estimated cost distribution with an auction-theoretic model to simulate outcomes under institutions that were not actually used. A simple comparison of average winning prices across formats can confound differences in products with the effect of the format, so we also conduct econometric analysis that controls for product characteristics.</p>
+      <p><b>Deliverables</b> Comparisons of expected winning prices and failure probabilities across alternative institutions, a quantitative basis for setting starting prices, and estimates of the effects of changes in disclosure policy</p>
+      <p class="refs"><b>Key references</b> Paarsch (1997, <i>Journal of Econometrics</i>); Athey, Levin &amp; Seira (2011, <i>Quarterly Journal of Economics</i>); Haruvy &amp; Katok (2013, <i>Production and Operations Management</i>)</p>
+      <details class="rel">
+        <summary>Related research by our members (7)</summary>
+        <ul class="publist">
+<li>Paul Sungwook Koh (Accepted), <a href="https://arxiv.org/abs/2404.07684">Merger Analysis with Unobserved Prices</a></li>
+<li>Paul Sungwook Koh (2025), <a href="https://doi.org/10.1016/j.ijindorg.2025.103206">Market Definition: A Sensitivity Analysis</a></li>
+<li>Jaeok Park (2024), <a href="https://rdcu.be/dmIX9">Signaling through Entry in Auctions with Sequential and Costly Participation</a></li>
+<li>Jin Yeub Kim (2022), <a href="http://www.kea.ne.kr/publication/ker/article/read?page=1&amp;perPageNum=10&amp;searchType&amp;keyword&amp;sortType&amp;sortOrder&amp;id=2459">Information Inequality and the Role of Public Information</a></li>
+<li>Paul Sungwook Koh (Working Paper), <a href="https://doi.org/10.48550/arXiv.2407.12924">Concentration-Based Inference for Evaluating Horizontal Mergers</a></li>
+<li>Paul Sungwook Koh (Working Paper), <a href="https://arxiv.org/abs/2604.15045">Antitrust on Aisle Five: How Well Do Divestiture Remedies Work?</a></li>
+<li>Daeyoung Jeong (Working Paper), <a href="http://dx.doi.org/10.2139/ssrn.5286659">Price Information Sharing and Collusion: An Experiment</a></li>
+        </ul>
+      </details>
+    </div>
+  </article>
+  <article class="cap" id="experiment">
+    <h3><span class="num">③</span> Testing Institutions in Experiments</h3>
+    <div class="cap-body">
+      <p class="lbl">Questions we answer</p>
+      <ul class="qs">
+        <li>How will participants respond to a new bidding rule?</li>
+        <li>Do the speed and price increment of a clock auction affect outcomes?</li>
+        <li>Could actual behavior differ from theoretical predictions?</li>
+      </ul>
+      <p><b>Approach</b> In laboratory experiments with real monetary incentives, we compare alternative institutions. Where appropriate, we design field experiments (controlled comparisons) that apply different conditions to a subset of auctions. Our members have conducted experimental research on auctions, bargaining, collusion, and mediation.</p>
+      <p><b>Deliverables</b> Predicted effects before adoption and designs for field pilots</p>
+      <p class="refs"><b>Key references</b> Katok &amp; Kwasnica (2008, <i>Experimental Economics</i>); Lucking-Reiley (1999, <i>American Economic Review</i>)</p>
+      <details class="rel">
+        <summary>Related research by our members (10)</summary>
+        <ul class="publist">
+<li>Duk Gyoo Kim (2026), <a href="https://doi.org/10.1007/s00199-024-01585-6">Viable Nash Equilibria: An Experiment</a></li>
+<li>Duk Gyoo Kim (2026), <a href="https://doi.org/10.1016/j.eap.2026.03.033">Public Demand and Financial Implications for Retail CBDC: A Randomized Survey Experiment</a></li>
+<li>Duk Gyoo Kim (2026), <a href="https://doi.org/10.1515/bejeap-2025-0299">Demand for Home Pension and Reverse Mortgage: An Information Provision Survey Experiment</a></li>
+<li>Jaeok Park (2025), <a href="https://www.mohrsiebeck.com/en/article/an-experimental-study-of-auctions-with-externalities-101628jite-2025-0027/">An Experimental Study of Auctions with Externalities</a></li>
+<li>Duk Gyoo Kim (2025), <a href="https://doi.org/10.1016/j.socec.2025.102466">Rank versus Inequality—Does Gender Composition Matter?</a></li>
+<li>Duk Gyoo Kim (2025), <a href="https://doi.org/10.22812/jetem.2025.36.2.001">Clustering Standard Errors at the Session Level</a></li>
+<li>Duk Gyoo Kim (2022), <a href="https://authors.elsevier.com/sd/article/S2214-8043(22)00025-8">Probability Matching and Strategic Decision Making</a></li>
+<li>Duk Gyoo Kim (2021), <a href="https://doi.org/10.1016/j.socec.2021.101666">Big and Small Lies</a></li>
+<li>Daeyoung Jeong (Working Paper), <a href="http://dx.doi.org/10.2139/ssrn.5286659">Price Information Sharing and Collusion: An Experiment</a></li>
+<li>Jin Yeub Kim (Working Paper), <a href="https://drive.google.com/file/d/1l8ZaXmaxhZElvFZx9ilO9iQn1YTyC-nP/view?usp=sharing">Toward an Understanding of Optimal Mediation Choice</a></li>
+        </ul>
+      </details>
+    </div>
+  </article>
+  <article class="cap" id="design">
+    <h3><span class="num">④</span> Designing Auction and Procurement Rules</h3>
+    <div class="cap-body">
+      <p class="lbl">Questions we answer</p>
+      <ul class="qs">
+        <li>Which products should be procured through competitive bidding, and which through negotiation?</li>
+        <li>How should quality and delivery time be reflected in evaluation in addition to price?</li>
+        <li>Does favoring new entrants or small firms reduce total procurement cost?</li>
+        <li>Are low winning prices offset by renegotiation, delivery delays, or lower quality after the award?</li>
+      </ul>
+      <p><b>Approach</b> After specifying the client's objectives (cost, quality, supply chain stability, fairness) and constraints, we derive candidate rules using mechanism design theory and evaluate them through data analysis, counterfactual analysis, and experiments.</p>
+      <p><b>Deliverables</b> Criteria for choosing a procurement method by product group, weights for scoring auctions, the form and level of preference programs, and total cost analysis that includes post-award performance (renegotiation, delivery, quality)</p>
+      <p class="refs"><b>Key references</b> Bulow &amp; Klemperer (1996, <i>American Economic Review</i>); Bajari, McMillan &amp; Tadelis (2009, <i>Journal of Law, Economics, and Organization</i>); Che (1993, <i>RAND Journal of Economics</i>); Lewis &amp; Bajari (2011, <i>Quarterly Journal of Economics</i>); Krasnokutskaya &amp; Seim (2011, <i>American Economic Review</i>); Decarolis (2014, <i>American Economic Journal: Applied Economics</i>)</p>
+      <details class="rel">
+        <summary>Related research by our members (14)</summary>
+        <ul class="publist">
+<li>Duk Gyoo Kim (Accepted), <a href="https://kimdukgyoo.github.io/PDFfiles/CitizenLottery.pdf">Good-Citizen Lottery</a></li>
+<li>Duk Gyoo Kim (2026), <a href="https://es.re.kr/jetem/view.php?year=&amp;month=&amp;vol=&amp;no=&amp;article_idx=499">Grant Lottery: Why Funding Agencies May Rationally Introduce Randomness</a></li>
+<li>Jaeok Park (2025), <a href="https://www.mohrsiebeck.com/en/article/an-experimental-study-of-auctions-with-externalities-101628jite-2025-0027/">An Experimental Study of Auctions with Externalities</a></li>
+<li>Jin Yeub Kim (2025), <a href="https://doi.org/10.1016/j.jet.2025.106069">Biased Mediation: Selection and Effectiveness</a></li>
+<li>Jaeok Park (2024), <a href="https://rdcu.be/dmIX9">Signaling through Entry in Auctions with Sequential and Costly Participation</a></li>
+<li>Daeyoung Jeong, Semin Kim (2024), <a href="https://doi.org/10.1111/jpet.12707">On the (Robust) Ex-post Stability of Constitutions</a></li>
+<li>Semin Kim (2023), <a href="https://link.springer.com/article/10.1007/s00355-023-01457-3">Unanimity and Local Incentive Compatibility in Sparsely Connected Domains</a></li>
+<li>Duk Gyoo Kim (2023), <a href="https://doi.org/10.1111/sjoe.12528">Penalty Lottery</a></li>
+<li>Daeyoung Jeong, Semin Kim (2023), <a href="https://www.sciencedirect.com/science/article/abs/pii/S0899825623001501">Stable Constitutions</a></li>
+<li>Jin Yeub Kim (2022), <a href="https://doi.org/10.1371/journal.pone.0266278">Neutral Public Good Mechanisms</a></li>
+<li>Duk Gyoo Kim (2021), <a href="https://doi.org/10.1016/j.econlet.2021.110059">Vaccination Lottery</a></li>
+<li>Semin Kim (2017), <a href="https://doi.org/10.1016/j.geb.2017.04.012">Ordinal versus Cardinal Voting Rules: A Mechanism Design Approach</a></li>
+<li>Jaeok Park (2016), <a href="http://link.springer.com/article/10.1007/s00199-015-0915-6">Second-Price Auctions with Sequential and Costly Participation</a></li>
+<li>Semin Kim (Working Paper), <a href="https://drive.google.com/file/d/1pGDK4gM-JGrJxrU6DEc6J9RiGKcglw3C/view?usp=drive_link">Ordinal Bayesian Incentive Compatibility at the Boundary of Genericity</a></li>
+        </ul>
+      </details>
+    </div>
+  </article>
+  <article class="cap" id="bargaining">
+    <h3><span class="num">⑤</span> Bargaining and Negotiation Strategy</h3>
+    <div class="cap-body">
+      <p class="lbl">Questions we answer</p>
+      <ul class="qs">
+        <li>How should the reference point (anchor) of a negotiation be set?</li>
+        <li>What do the size and sequence of concessions signal to the other side?</li>
+        <li>How should a buyer respond to post-award renegotiation, negotiation with the runner-up, or a failed auction?</li>
+      </ul>
+      <p><b>Approach</b> We model the negotiation using noncooperative bargaining theory, signaling theory, and behavioral economics (reference dependence, loss aversion), and we assess the sources of bargaining power (outside options, costs of delay, information).</p>
+      <p><b>Deliverables</b> Stage-by-stage negotiation strategies, plans for anchoring and concessions, and training for practitioners</p>
+      <p class="refs"><b>Key references</b> Rubinstein (1982, <i>Econometrica</i>); Kahneman, Knetsch &amp; Thaler (1990, <i>Journal of Political Economy</i>)</p>
+      <details class="rel">
+        <summary>Related research by our members (13)</summary>
+        <ul class="publist">
+<li>Duk Gyoo Kim (2026), <a href="https://doi.org/10.1016/j.jet.2026.106190">Positive and Negative Selection in Bargaining</a></li>
+<li>Daeyoung Jeong (2026), <a href="https://doi.org/10.1016/j.jebo.2026.107777">How Confirmation Bias Makes Persuaders More Honest</a></li>
+<li>Jin Yeub Kim (2025), <a href="https://doi.org/10.1016/j.jet.2025.106069">Biased Mediation: Selection and Effectiveness</a></li>
+<li>Duk Gyoo Kim (2024), <a href="https://authors.elsevier.com/sd/article/S0899-8256(24)00062-9">Multilateral Bargaining over the Division of Losses</a></li>
+<li>Duk Gyoo Kim (2023), <a href="https://doi.org/10.1016/j.joep.2022.102589">“One Bite at the Apple”: Legislative Bargaining without Replacement</a></li>
+<li>Jin Yeub Kim (2022), <a href="https://doi.org/10.1007/s10058-021-00261-8">Negotiation Statements with Promise and Threat</a></li>
+<li>Jin Yeub Kim (2022), <a href="https://doi.org/10.1080/1226508X.2021.2006739">A Unique and Robust Social Contract: An Application to Negotiations with Probabilistic Conflicts</a></li>
+<li>Duk Gyoo Kim (2022), <a href="http://dx.doi.org/10.1111/caje.12574">Multilateral Bargaining with Proposer Selection Contest</a></li>
+<li>Jin Yeub Kim (2019), <a href="https://doi.org/10.1257/pandp.20191100">Neutral Bargaining in Financial Over-The-Counter Markets</a></li>
+<li>Duk Gyoo Kim (2019), <a href="https://doi.org/10.1016/j.geb.2019.09.007">Recognition without Replacement in Legislative Bargaining</a></li>
+<li>Daeyoung Jeong (2019), <a href="https://www.sciencedirect.com/science/article/pii/S0022053118306835">Using Cheap Talk to Polarize or Unify a Group of Decision Makers</a></li>
+<li>Jin Yeub Kim (2017), <a href="http://dx.doi.org/10.1016/j.geb.2017.02.013">Interim Third-Party Selection in Bargaining</a></li>
+<li>Jin Yeub Kim (Working Paper), <a href="https://drive.google.com/file/d/1l8ZaXmaxhZElvFZx9ilO9iQn1YTyC-nP/view?usp=sharing">Toward an Understanding of Optimal Mediation Choice</a></li>
+        </ul>
+      </details>
+    </div>
+  </article>
+  <article class="cap" id="antitrust">
+    <h3><span class="num">⑥</span> Detecting Bid Rigging and Competition Policy Analysis</h3>
+    <div class="cap-body">
+      <p class="lbl">Questions we answer</p>
+      <ul class="qs">
+        <li>Can patterns inconsistent with competitive bidding be identified in bid data?</li>
+        <li>Does the exchange of price information between firms restrict competition?</li>
+        <li>How can economic analysis inform leniency programs and merger review?</li>
+      </ul>
+      <p><b>Approach</b> We apply collusion screens based on the statistical differences that competitive and collusive bidding leave in the data, and we derive priorities for investigation. Screens are used as tools to narrow the set of targets, not as conclusive evidence. For merger analysis, we use methods for market definition and for estimating anticompetitive effects.</p>
+      <p><b>Deliverables</b> Investigation priorities for suspect product groups and firm combinations, analysis of the competitive effects of information exchange, and analysis of the competitive effects of mergers</p>
+      <p class="refs"><b>Key references</b> Porter &amp; Zona (1993, <i>Journal of Political Economy</i>); Kawai &amp; Nakabayashi (2022, <i>Journal of Political Economy</i>); Chassang, Kawai, Nakabayashi &amp; Ortner (2022, <i>Econometrica</i>)</p>
+      <details class="rel">
+        <summary>Related research by our members (9)</summary>
+        <ul class="publist">
+<li>Paul Sungwook Koh (Accepted), <a href="https://arxiv.org/abs/2404.07684">Merger Analysis with Unobserved Prices</a></li>
+<li>Daeyoung Jeong (2026), <a href="https://doi.org/10.1515/ajle-2026-0003">The Impact of Dual-agency Leniency Policy on Cartel Detection</a></li>
+<li>Paul Sungwook Koh (2025), <a href="https://doi.org/10.1016/j.ijindorg.2025.103206">Market Definition: A Sensitivity Analysis</a></li>
+<li>Paul Sungwook Koh (2025), <a href="https://doi.org/10.1007/s11151-025-10038-w">Economics at the FTC: Labor Markets Research, Misleading Training Claims, a Supermarket Merger, Deception in the Gig Economy, and Loyalty Discounts</a></li>
+<li>Jaeok Park (2016), Competition and News Bias</li>
+<li>Jaeok Park (2014), Pricing of Complementary Goods as an Implicit Financial Arrangement</li>
+<li>Daeyoung Jeong (Working Paper), <a href="http://dx.doi.org/10.2139/ssrn.5286659">Price Information Sharing and Collusion: An Experiment</a></li>
+<li>Paul Sungwook Koh (Working Paper), <a href="https://doi.org/10.48550/arXiv.2407.12924">Concentration-Based Inference for Evaluating Horizontal Mergers</a></li>
+<li>Paul Sungwook Koh (Working Paper), <a href="https://arxiv.org/abs/2604.15045">Antitrust on Aisle Five: How Well Do Divestiture Remedies Work?</a></li>
+        </ul>
+      </details>
+    </div>
+  </article>
+  <article class="cap" id="matching">
+    <h3><span class="num">⑦</span> Designing Assignment and Matching Rules</h3>
+    <div class="cap-body">
+      <p class="lbl">Questions we answer</p>
+      <ul class="qs">
+        <li>In assignment problems where prices cannot be used, which rules are efficient and fair?</li>
+        <li>Which rules give participants an incentive to report their preferences truthfully?</li>
+        <li>Can congestion and first-come-first-served races in reservation systems be reduced?</li>
+      </ul>
+      <p><b>Approach</b> We design assignment rules based on the criteria of matching theory (stability, efficiency, strategy-proofness) and compare them with current rules in simulations using actual preference data.</p>
+      <p><b>Applications</b> Medical residency matching, college admissions and school assignment, daycare and kindergarten assignment, personnel assignment and transfers in public institutions, public rental housing allocation, organ transplantation (kidney exchange), course registration and dormitory assignment, and public service reservations</p>
+      <p><b>Deliverables</b> Proposed assignment rules, simulations comparing them with current rules, and support for developing operational software</p>
+      <p class="refs"><b>Key references</b> Gale &amp; Shapley (1962, <i>American Mathematical Monthly</i>); Roth &amp; Peranson (1999, <i>American Economic Review</i>); Abdulkadiro&#287;lu &amp; S&ouml;nmez (2003, <i>American Economic Review</i>)</p>
+      <details class="rel">
+        <summary>Related research by our members (7)</summary>
+        <ul class="publist">
+<li>Jaeok Park, Jin Yeub Kim (2026), <a href="https://doi.org/10.1016/j.geb.2025.12.003">Marginal Contribution and Singleton Cores in One-Sided Matching and Assignment</a></li>
+<li>Jaeok Park (2022), <a href="https://doi.org/10.1016/j.jmateco.2021.102627">Core and Top Trading Cycles in a Market with Indivisible Goods and Externalities</a></li>
+<li>Jaeok Park (2021), University-Blind Recruitment: Screening and Bias (in Korean)</li>
+<li>Jaeok Park (2020), Joint Recruitment of Public Institutions: Who Gains and Who Loses? (in Korean)</li>
+<li>Daeyoung Jeong (2019), <a href="https://rdcu.be/bEmI4">Job Market Signaling with Imperfect Competition Among Employers</a></li>
+<li>Jaeok Park (2017), <a href="http://link.springer.com/article/10.1007/s00182-016-0543-9">Competitive Equilibrium and Singleton Cores in Generalized Matching Problems</a></li>
+<li>Jin Yeub Kim (Working Paper), <a href="https://drive.google.com/file/d/1csoO5N7UHQZDVj0SE42bV2MhP-Ogx6fX/view?usp=sharing">Partner Selection When Productivity Predicts Weaker Collaborative Fit</a></li>
+        </ul>
+      </details>
+    </div>
+  </article>
+
+<h2>Who We Work With</h2>
+<div class="aud">
+  <div class="aud-item">
+    <h3>Corporate procurement</h3>
+    <p class="aud-caps">①②③④⑤</p>
+    <p>Setting starting prices, choosing procurement methods, reflecting quality and delivery in evaluation, supplier negotiation strategy, and total cost analysis including post-award performance</p>
+  </div>
+  <div class="aud-item">
+    <h3>Competition authorities</h3>
+    <p class="aud-caps">①②⑥</p>
+    <p>Bid-rigging screens, analysis of information exchange, analysis of leniency programs, and merger analysis</p>
+  </div>
+  <div class="aud-item">
+    <h3>Public procurement agencies</h3>
+    <p class="aud-caps">①②④⑥</p>
+    <p>Setting reserve prices, designing evaluation criteria and weights, evaluating small-business preference programs, and monitoring collusion with bid data</p>
+  </div>
+  <div class="aud-item">
+    <h3>Public bodies that run assignment systems</h3>
+    <p class="aud-caps">⑦</p>
+    <p>Assignment of schools, childcare facilities, and public rental housing; personnel assignment; and design of reservation systems</p>
+  </div>
+</div>
+
+<h2>Policy and Practical Experience</h2>
+<ul class="exp">
+  <li>Commissioned research for the Korea Fair Trade Commission, "Economic Analysis Methods for Assessing the Anticompetitive Effects of Information Exchange" (2024; Principal Investigator: Daeyoung Jeong)</li>
+  <li>Analysis of the anticompetitive effects of mergers across various industries at the Bureau of Economics, U.S. Federal Trade Commission (2022–2025; Paul Sungwook Koh)</li>
+  <li>Member, Special Committee on National Cohesion and Media, Presidential Committee for National Cohesion (2023; Daeyoung Jeong)</li>
+  <li>Lectures on auction systems and strategic negotiation for procurement staff of a major Korean firm (2026, two sessions; Daeyoung Jeong)</li>
+  <li>Economist, The Bank of Korea Economic Research Institute (2016–2018; Daeyoung Jeong)</li>
+</ul>
+
+<h2>Process</h2>
+<ol class="process">
+  <li><b>Diagnosis</b>: We review the client's objectives, current rules, and available data.</li>
+  <li><b>Data analysis</b>: We estimate participants' costs, values, and behavior from bidding and transaction data.</li>
+  <li><b>Design</b>: We derive candidate rules from theoretical models.</li>
+  <li><b>Evaluation</b>: We compare candidate rules through counterfactual simulations and experiments.</li>
+  <li><b>Pilot</b>: We apply the selected rule to a limited set of products or periods and measure the results.</li>
+  <li><b>Implementation and monitoring</b>: The rule is extended, and its performance is monitored over time.</li>
+</ol>
+
+<h2>Data Confidentiality</h2>
+<ul>
+  <li>We sign a nondisclosure agreement, and data provided to us are used only for the purposes stated in the contract.</li>
+  <li>The storage and processing of data and the level of security are agreed with the client and specified in the contract.</li>
+  <li>Information that identifies individuals or firms can be de-identified before analysis.</li>
+  <li>At the client's request, analysis can be conducted within the client's own computing environment.</li>
+  <li>Results are presented in academic venues only with the client's prior consent.</li>
+</ul>
+
+<h2>Forms of Collaboration</h2>
+<div class="forms">
+  <div><b>Commissioned research</b><span>Data analysis, rule design, and reports for a specific project</span></div>
+  <div><b>Advisory</b><span>Ongoing advice on rule changes, auction design, and negotiation strategy</span></div>
+  <div><b>Training and lectures</b><span>Training for staff on auctions, negotiation, and game theory</span></div>
+  <div><b>Joint research</b><span>Long-term collaboration for academic research</span></div>
+</div>
+
+<h2>Contact</h2>
+<div class="contact">
+  <p>Inquiries: MarketDesign.Yonsei [at] gmail.com</p>
+  <p>Please include your organization, the topic of interest, and a brief description of the available data. We will reply after review.</p>
+</div>
+
+</main>
+<footer>
+  <div class="inner">
+    <img src="../assets/img/yonsei-emblem-sm.png" alt="">
+    <p>The Market Design Lab is a research lab of the <a href="http://yeri.yonsei.ac.kr/">Yonsei Economic Research Institute</a>, established in 2026.<br>Yonsei University, 50 Yonsei-ro, Seodaemun-gu, Seoul 03722, Republic of Korea · MarketDesign.Yonsei [at] gmail.com<br>© 2026 Market Design Lab</p>
+  </div>
+</footer>
+</body>
+</html>
